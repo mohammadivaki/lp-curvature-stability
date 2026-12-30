@@ -46,7 +46,7 @@ For the two local theorems we use the [$C^3$ norm](LpStability/C3.lean) of the h
 
 ## Formalization Notes
 
-1. **Uniqueness theorem, p. 2.** For the uniqueness of smooth strictly convex solutions to $h_K^{1-p}/\mathcal{K}_K=1$, assume $p\ne 1,n$ (at $p=n$, every centered ball is a solution; see [`page_two_counterexample`](LpStability/Rigidity.lean#L32)).
+1. **Uniqueness theorem, p. 2.** For the uniqueness of smooth strictly convex solutions to $h_K^{1-p}/\mathcal{K}_K=1$, assume $p\ne 1,n$.
 2. **Lemma 3.1, p. 7.** In the formula for $c_0$, take $v$ to be a unit vector, as in the proof. For arbitrary $v$ the [spherical average](LpStability/Center.lean) of $(u\cdot v)^2$ is $\|v\|^2/n$.
 
 ## Build and Verification
