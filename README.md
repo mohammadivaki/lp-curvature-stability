@@ -48,7 +48,6 @@ For the two local theorems we use the [$C^3$ norm](LpStability/C3.lean) of the h
 
 1. **Theorem, p. 2.** Assume $p\ne 1,n$.
 2. **Lemma 3.1, p. 7.** In the formula for $c_0$, take $v$ to be a unit vector, as in the proof. For arbitrary $v$ the [spherical average](LpStability/Center.lean) of $(u\cdot v)^2$ is $\|v\|^2/n$.
-3. **Theorem 3.2(2), p. 8.** Since $0<E_p(\widetilde K)\le 1$, the actual deficit $1-E_p(\widetilde K)$ is automatically less than $1$. When the hypothesis $1-\varepsilon\le E_p(\widetilde K)$ is stated as an inequality for a free parameter $\varepsilon$, Lean adds $\varepsilon<1$ so that $(1-\varepsilon)^{1/p}$ is well-defined; without it, the [proof](LpStability/Negative.lean) gives $r\le E_p(\widetilde K)^{1/p}$.
 
 ## Build and Verification
 
