@@ -22,7 +22,7 @@ Lean 4 (`v4.37.0`) formalization of *On the stability of the $L_p$-curvature* by
 
 [LpStability.lean](LpStability.lean) imports the project. The declarations belong to the namespace `LpStability`. We write $n$ for the ambient dimension and use the spherical average in the squared $L^2$-norm. Questions 1–3 are not assertions of the paper.
 
-<details open>
+<details>
 <summary>Statements and proofs</summary>
 
 - **§1.** We define the [curvature ratio and the volume normalization](LpStability/Basic.lean), prove the [rigidity theorem](LpStability/Rigidity.lean) and the [classification for $p=1$](LpStability/ConstantOne.lean). We derive [(1.1)](LpStability/SantaloPoint.lean) from the [transformation law](LpStability/AffineCenter.lean). We prove [Pogorelov’s characterization of ellipsoids](LpStability/Pogorelov.lean). The [minimum](LpStability/BanachAttainment.lean) in the definition of the Banach–Mazur distance is attained.
